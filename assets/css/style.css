@@ -122,6 +122,18 @@ footer{background:#0b1f3f;color:#b7c8e3}
 .ti-role{margin-block:5px}
 .article .tag-cloud{display:flex;gap:9px;flex-wrap:wrap;padding:0;list-style:none}
 .tag-cloud li{background:var(--cloud);color:#163976;font-size:.85rem;border-radius:24px;padding:6px 14px}
+.article .lesson-links{margin:16px 0 20px;gap:6px 20px}
+.article .lesson-links .btn-primary{text-align:center}
+.expertise{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:18px 24px;margin:22px 0 0}
+.expertise dt{font-weight:630;color:var(--ink);padding-top:4px}
+.expertise dd,.expertise .tag-cloud{margin:0}
+@media(max-width:1000px){
+  .article .lesson-links{flex-direction:column;align-items:flex-start}
+}
+@media(max-width:700px){
+  .expertise{grid-template-columns:minmax(0,1fr);gap:8px}
+  .expertise dt:not(:first-child){margin-top:10px}
+}
 .contact-form,.form-field{display:grid;gap:16px}
 .contact-form{margin-top:28px}
 .form-field{gap:6px}

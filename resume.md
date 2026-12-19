@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Resume / CV
+description: Harish Kumar teaches Grades 9–12 mathematics in Hong Kong, coordinates the IB Extended Essay and builds interactive lessons and assessment tools.
 ---
 
 <div class="page-card">
@@ -21,7 +22,8 @@ title: Resume / CV
   <p style="margin-top:0.6rem;"><strong>Registered Teacher, Hong Kong · Permanent Resident, Hong Kong</strong></p>
 
   <h2>Profile</h2>
-  <p>Hong Kong-registered mathematics educator and permanent resident with more than four years as a full-time high-school mathematics teacher within an eight-year education-sector career spanning school teaching, academic enrichment and STEM programme development. Currently teaches Grades 9–12 across American standards-based and IBDP pathways, including DP Mathematics: Analysis and Approaches (AA) and Applications and Interpretation (AI), and was appointed IBDP Extended Essay Coordinator in August 2026. Combines rigorous, inquiry-led practice with assessment-informed differentiation and purposeful technology to develop conceptual understanding, mathematical reasoning, modelling, problem-solving, communication and transfer of learning.</p>
+  <p>I’m a Hong Kong-registered mathematics teacher with eight years in education, including more than four years of full-time secondary teaching. At Stamford American School Hong Kong, I teach Grades 9–12, including IBDP Mathematics AA and AI. I also coordinate the Extended Essay for around 165 students across two cohorts, working with 23 supervisors.</p>
+  <p>I use interactive models and formative assessment to make students’ mathematical thinking visible. I also built the gradebook and dashboard now used by Stamford’s entire high school mathematics department.</p>
 
   <h2>Professional Experience</h2>
   <div class="timeline">
@@ -30,8 +32,8 @@ title: Resume / CV
       <h4 class="ti-role">IBDP Extended Essay Coordinator (Additional Appointment)</h4>
       <div class="ti-place">Stamford American School Hong Kong · Hong Kong</div>
       <ul>
-        <li>Lead the school's IBDP Extended Essay programme, establishing a coherent cycle of milestones, reflection points, academic-integrity expectations and submission-readiness checks while guiding students and supervisors in research, academic writing, referencing and reflection.</li>
-        <li>Designed and deployed an automated system supporting diploma-wide IBDP Extended Essay coordination for approximately 165 students across two DP cohorts, with 23 supervisors currently assigned; it centralises milestones, deadlines and academic-integrity indicators, prioritises interventions, and generates supervisor briefs for human review.</li>
+        <li>Lead the IBDP Extended Essay programme from the first research proposal to final submission. Help students refine their questions, build an argument and cite sources. Guide supervisors through research milestones and reflection meetings.</li>
+        <li>Introduced a system to identify students falling behind on research milestones. Work with supervisors and the DP Coordinator to arrange support, including supervised writing sessions and follow-up with families.</li>
       </ul>
     </div>
     <div class="timeline-item">
@@ -39,11 +41,15 @@ title: Resume / CV
       <h4 class="ti-role">High School Mathematics Teacher</h4>
       <div class="ti-place">Stamford American School Hong Kong · Hong Kong</div>
       <ul>
-        <li>Teach Grades 9–12 mathematics across American standards-based and IBDP pathways, including AERO/Common Core-aligned courses in Grades 9–10 and DP Mathematics: Analysis and Approaches and Applications and Interpretation in Grades 11–12.</li>
-        <li>Design inquiry-led units and assessments that use formative and summative evidence to diagnose misconceptions, differentiate support and extend advanced learners while developing reasoning, modelling, problem-solving and communication.</li>
-        <li>Served for three academic years as a middle- and high-school homeroom teacher, providing pastoral care through advisory and social-emotional learning, monitoring students' academic progress and wellbeing, and coordinating support with families, counsellors and grade-level colleagues.</li>
-        <li>Developed a high-school-wide academic-integrity system that automates daily review of document revision histories and access signals, flags potential process-integrity concerns for contextual teacher verification, and reduces repetitive checking while protecting teachers' time for feedback and student support.</li>
-        <li>Previous responsibilities at Stamford American School Hong Kong included teaching middle-school mathematics and interdisciplinary STEM, including coding, as well as the Cornerstones programme, alongside weekend classes, mathematics and STEM camps, and co-curricular programmes.</li>
+        <li>Teach IB Diploma Programme Mathematics in Grades 11–12, including Analysis and Approaches (AA) and Applications and Interpretation (AI). In Grades 9–10, use MYP-aligned inquiry and assessment within the school’s AERO/Common Core curriculum.</li>
+        <li>Design interactive investigations across Grades 9–12. Students make predictions, test conjectures with simulations, connect graphs to algebra and justify their conclusions.</li>
+        <li>Plan different ways into the same problem. Students can revisit a prerequisite skill with a worked example or extend the investigation by justifying a pattern and finding a general rule.</li>
+        <li>Pair mathematical vocabulary with animated diagrams and explanations in English, Traditional and Simplified Chinese, Japanese and Korean.</li>
+        <li>Use live workbook responses and summative assessments to identify misconceptions. Revisit the difficult step in the next lesson, then check whether students can apply it independently to a new problem.</li>
+        <li>Developed a shared gradebook and dashboard with input from the Head of Mathematics. The whole high school mathematics department uses them to compare results by assessment objective and check which skills have been assessed across classes.</li>
+        <li>Build students’ independence with unfamiliar problems through guided questions and collaborative problem-solving. Gradually withdraw prompts as students develop their own strategies.</li>
+        <li>Served for three academic years as a middle and high school homeroom teacher. Led advisory sessions on social and emotional learning and coordinated pastoral support with families, counsellors and grade-level colleagues.</li>
+        <li>Led the Gifted and Talented mathematics club and taught middle school mathematics and interdisciplinary STEM, including coding, through Cornerstones. Earlier responsibilities included weekend classes and mathematics and STEM camps.</li>
       </ul>
     </div>
     <div class="timeline-item">
@@ -51,8 +57,7 @@ title: Resume / CV
       <h4 class="ti-role">Mathematics Instructor (IB DP / MYP / IGCSE / A Level)</h4>
       <div class="ti-place">DragonPrep · Hong Kong</div>
       <ul>
-        <li>Delivered personalised mathematics instruction in small-group and one-to-one settings, using diagnostic evidence to address misconceptions, strengthen fluency and build confidence.</li>
-        <li>Strengthened students' examination technique through focused review, structured practice and clear academic feedback.</li>
+        <li>Taught mathematics one-to-one and in small groups. Analysed written solutions to pinpoint misconceptions, then used guided practice and unfamiliar questions to build fluency and exam technique.</li>
       </ul>
     </div>
     <div class="timeline-item">
@@ -60,8 +65,7 @@ title: Resume / CV
       <h4 class="ti-role">Mathematics, Physics and Computer Science Instructor (IB DP / MYP / IGCSE / A Level)</h4>
       <div class="ti-place">HKExcel Education · Hong Kong</div>
       <ul>
-        <li>Taught mathematics, physics and computer science, including IB DP Computer Science at SL and HL, to international-school learners across IB, MYP, IGCSE and A Level pathways.</li>
-        <li>Adapted technology-enhanced instruction using guided practice, differentiated tasks, targeted reinforcement and focused academic support.</li>
+        <li>Taught mathematics, physics and computer science to international school students, including IB Diploma Computer Science at SL and HL. Used worked examples and guided practice to help students translate unfamiliar questions into equations, diagrams or algorithms.</li>
       </ul>
     </div>
     <div class="timeline-item">
@@ -69,22 +73,29 @@ title: Resume / CV
       <h4 class="ti-role">STEM Education Specialist &amp; Project Consultant</h4>
       <div class="ti-place">ActiveKids · Hong Kong</div>
       <ul>
-        <li>Designed and facilitated hands-on, project-based STEM programmes for students in international-school settings.</li>
-        <li>Delivered teacher workshops and curriculum support focused on integrating STEM, collaboration, creativity and applied problem-solving into classroom practice.</li>
+        <li>Designed hands-on STEM programmes for international schools and led teacher workshops on planning projects that combine mathematics, technology and collaborative problem-solving.</li>
       </ul>
     </div>
   </div>
 
-  <h2>Digital Innovation Projects</h2>
+  <h2>Teaching and Digital Innovation Projects</h2>
   <ul>
-    <li><strong>IBDP Extended Essay Coordination Platform</strong> — Built and deployed a diploma-wide automated IBDP Extended Essay coordination platform supporting approximately 165 students across two DP cohorts, with 23 supervisors currently assigned; it centralises milestones and deadlines, surfaces process-integrity indicators, prioritises interventions, generates supervisor briefs for human review and provides cohort analytics. <a href="https://harishkumarjhaldiyal.github.io/ee-platform/" target="_blank" rel="noopener">View project →</a></li>
-    <li><strong>IB Math IA Compass</strong> — Published an interactive student guide for AA/AI at SL/HL, supporting topic discovery, research-question refinement, criteria-based self-assessment and worked examples. <a href="https://harishkumarjhaldiyal.github.io/ia-compass/" target="_blank" rel="noopener">View project →</a></li>
-    <li><strong>Cover Teachers</strong> — Built a timetable-driven cover system for a 51-teacher, 662-entry high-school timetable and piloted it with school leadership; it prioritises subject fit, balances cover load and prepares Outlook drafts. <a href="https://harishkumarjhaldiyal.github.io/cover-teachers/" target="_blank" rel="noopener">View project →</a></li>
-    <li><strong>Integrity Tracker</strong> — Built a high-school-wide monitoring workflow that flags large revision changes, outside-domain collaborators and late-night editing patterns for contextual teacher review. <a href="https://harishkumarjhaldiyal.github.io/ia-integrity-tracker/" target="_blank" rel="noopener">View project →</a></li>
-    <li><strong>Maths Department Dashboard</strong> — Built a department gradebook and dashboard for Grades 9–12 mathematics, now used by the whole high school mathematics department, with summatives aligned to assessment objectives (AO1–AO4) in Grades 9–10 and DP paper marks converted through IB grade boundaries; it provides course overviews, cross-teacher alignment for moderation, needs-attention flags, student profiles and a nightly integrity check of Grade 12 Internal Assessment documents. The linked demo uses fictional data. <a href="https://harishkumarjhaldiyal.github.io/maths-dashboard/" target="_blank" rel="noopener">View project →</a></li>
-    <li><strong>Leadership Compass OS</strong> — Developed an offline leadership prototype integrating curriculum coordination, EE oversight, pastoral follow-up, communication, accountability and weekly risk review. <a href="https://harishkumarjhaldiyal.github.io/leadership-compass/" target="_blank" rel="noopener">View project →</a></li>
+    <li><strong>IBDP Extended Essay Coordination Platform</strong> — I built a platform that combined deadlines, reflection records and academic integrity checks in a brief for each supervisor. The demo shows how a supervisor can identify who needs a conversation and what to ask. <a href="https://harishkumarjhaldiyal.github.io/ee-platform/" target="_blank" rel="noopener">View project →</a></li>
+    <li><strong>Maths Department Dashboard</strong> — I brought student profiles, assessment calendars and results for Grades 9–12 into one view. Teachers can compare marks across classes for moderation and follow up with individual students. <a href="https://harishkumarjhaldiyal.github.io/maths-dashboard/" target="_blank" rel="noopener">View project →</a></li>
+    <li>
+      <strong>Interactive Mathematics Lessons &amp; Workbooks</strong> — I create interactive lessons across Grades 9–12 with simulations, differentiated practice and multilingual support. My workbook activities give students hints in stages and immediate feedback. I can see their working and attempts as they progress.
+      <div class="actions lesson-links">
+        <a class="btn-primary" href="/#classroom">Explore an interactive lesson →</a>
+        <a class="text-link" href="/binomial-workbook/" target="_blank" rel="noopener">Try the mathematics workbook ↗</a>
+        <a class="text-link" href="/binomial-workbook/tracker.html" target="_blank" rel="noopener">View the teacher tracker ↗</a>
+      </div>
+    </li>
+    <li><strong>IB Math IA Compass</strong> — My Internal Assessment guide helps AA and AI students at Standard and Higher Level explore topics, refine research questions and assess their work against the criteria using worked examples. <a href="https://harishkumarjhaldiyal.github.io/ia-compass/" target="_blank" rel="noopener">View project →</a></li>
+    <li><strong>Integrity Tracker</strong> — I built a tool for the high school that checks document histories each night for large edits, external collaborators and late-night changes. Teachers review the context of each flag before deciding how to respond. <a href="https://harishkumarjhaldiyal.github.io/ia-integrity-tracker/" target="_blank" rel="noopener">View project →</a></li>
+    <li><strong>Cover Teachers</strong> — I piloted this cover system with school leadership on a timetable of 51 teachers and 662 entries. It matches teachers to subjects, balances cover duties and prepares Outlook drafts. <a href="https://harishkumarjhaldiyal.github.io/cover-teachers/" target="_blank" rel="noopener">View project →</a></li>
+    <li><strong>Leadership Compass OS</strong> — I designed an offline prototype for school leaders to review curriculum planning, EE progress, pastoral concerns and follow-up responsibilities each week. <a href="https://harishkumarjhaldiyal.github.io/leadership-compass/" target="_blank" rel="noopener">View project →</a></li>
   </ul>
-
+  <p class="related-links">The student, staff and assessment records in the public demos are fictional.</p>
   <a class="text-link" href="/projects.html">Explore all seven projects, including the live workbook →</a>
 
   <h2>Education</h2>
@@ -115,23 +126,51 @@ title: Resume / CV
   </ul>
 
   <h2>Core Expertise</h2>
-  <ul class="tag-cloud">
-    <li>IBDP Extended Essay coordination</li>
-    <li>Grades 9-12 mathematics</li>
-    <li>IBDP Mathematics AA &amp; AI</li>
-    <li>American standards-based mathematics (AERO/Common Core)</li>
-    <li>prior IB MYP, IGCSE &amp; A Level instruction</li>
-    <li>curriculum and assessment design</li>
-    <li>inquiry-based learning</li>
-    <li>conceptual understanding</li>
-    <li>mathematical reasoning, modelling and communication</li>
-    <li>problem-solving</li>
-    <li>differentiation and extension</li>
-    <li>assessment-informed instruction</li>
-    <li>academic integrity and research guidance</li>
-    <li>educational technology</li>
-    <li>Google Workspace automation</li>
-    <li>interdisciplinary STEM</li>
-    <li>multilingual learning environments</li>
-  </ul>
+  <dl class="expertise">
+    <dt>Curriculum</dt>
+    <dd>
+      <ul class="tag-cloud">
+        <li>IBDP Mathematics AA &amp; AI</li>
+        <li>AERO/Common Core</li>
+        <li>MYP-aligned practice</li>
+        <li>IGCSE and A Level tutoring</li>
+      </ul>
+    </dd>
+    <dt>Teaching</dt>
+    <dd>
+      <ul class="tag-cloud">
+        <li>Inquiry-based learning</li>
+        <li>Mathematical reasoning and modelling</li>
+        <li>Differentiation</li>
+        <li>EAL support</li>
+      </ul>
+    </dd>
+    <dt>Assessment</dt>
+    <dd>
+      <ul class="tag-cloud">
+        <li>Assessment for Learning (AfL)</li>
+        <li>Summative assessment design</li>
+        <li>Feedback</li>
+        <li>Assessment moderation</li>
+      </ul>
+    </dd>
+    <dt>Leadership</dt>
+    <dd>
+      <ul class="tag-cloud">
+        <li>Extended Essay coordination</li>
+        <li>Collaborative planning</li>
+        <li>Curriculum development</li>
+        <li>Academic integrity</li>
+      </ul>
+    </dd>
+    <dt>Technology</dt>
+    <dd>
+      <ul class="tag-cloud">
+        <li>Interactive visualisations</li>
+        <li>Google Workspace automation</li>
+        <li>Live workbooks</li>
+        <li>Interdisciplinary STEM</li>
+      </ul>
+    </dd>
+  </dl>
 </div>

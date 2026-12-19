@@ -7,7 +7,7 @@ title: Teaching Philosophy
   <span class="section-eyebrow">Teaching Philosophy</span>
   <h1>Clarity, challenge, <em>and care</em></h1>
   <p class="lead">
-    I believe that effective teaching begins with clarity, purpose, and strong relationships. Students learn best when they understand what they are learning, why it matters, and how they can improve. In mathematics, I aim to create a classroom where students feel both supported and challenged: supported enough to take risks, ask questions, and learn from mistakes, and challenged enough to think deeply, communicate clearly, and develop true independence.
+    I want students to feel supported enough to risk a prediction and challenged enough to defend it. By the end of a lesson, I want them to be able to show me what changed in their thinking and try the idea on their own.
   </p>
 </div>
 
@@ -18,11 +18,11 @@ title: Teaching Philosophy
     </div>
     <span class="pillar-eyebrow">Clarity</span>
     <h3>Understanding before procedure</h3>
-    <p>Conceptual understanding, not just answer-getting. Students should be able to explain their reasoning, justify their methods, and connect ideas across topics.</p>
+    <p>I ask students to move between a picture, an equation and their own words. Each one can reveal something the others miss.</p>
     <ul>
-      <li>Explicit instruction and worked examples, used strategically</li>
-      <li>Complex ideas broken into manageable steps</li>
-      <li>Students know what they are learning, why it matters, and how to improve</li>
+      <li>Model a difficult step with a worked example.</li>
+      <li>Ask a student to locate that step in a diagram.</li>
+      <li>Give partners time to explain why it works.</li>
     </ul>
   </div>
 
@@ -32,11 +32,11 @@ title: Teaching Philosophy
     </div>
     <span class="pillar-eyebrow">Challenge</span>
     <h3>High expectations for every student</h3>
-    <p>All students can make progress in mathematics when instruction is carefully structured and expectations are high — so learning should be rigorous, accessible, and meaningful.</p>
+    <p>The whole class can investigate the same idea. I vary the support students can draw on and the depth of reasoning I ask for.</p>
     <ul>
-      <li>Tasks that stretch thinking and require persistence, reflection, and precision</li>
-      <li>Guided practice, questioning, discussion, and purposeful problem-solving</li>
-      <li>Responsibility released gradually, towards genuine independence</li>
+      <li>Revisit a prerequisite skill with a short prompt.</li>
+      <li>Test a prediction by changing one variable.</li>
+      <li>Ask when a pattern holds and how to prove it.</li>
     </ul>
   </div>
 
@@ -46,41 +46,41 @@ title: Teaching Philosophy
     </div>
     <span class="pillar-eyebrow">Care</span>
     <h3>A calm, focused, positive classroom</h3>
-    <p>Students learn best where expectations are clear, routines are consistent, and respect is mutual — where they feel safe to contribute and effort, curiosity, and improvement are valued.</p>
+    <p>When two answers differ, I ask each student to explain their partner’s reasoning before deciding what they would change.</p>
     <ul>
-      <li>Clear routines and consistent expectations</li>
-      <li>Safe to ask questions, make mistakes, and improve</li>
-      <li>Feedback that is honest and supportive</li>
+      <li>Give everyone time to think before sharing.</li>
+      <li>Invite a sketch or a partial solution.</li>
+      <li>Ask what helped a student change their mind.</li>
     </ul>
   </div>
 </div>
 
 <div class="page-card">
   <span class="section-eyebrow">Assessment that guides learning</span>
-  <h2 class="plain">Not only to measure learning — to guide it</h2>
-  <p>I value feedback that is specific, actionable, and growth-oriented. Every assessment is a chance to move learning forward:</p>
+  <h2 class="plain">What will I teach differently tomorrow?</h2>
+  <p>I use live workbook attempts and summative assessments to decide what needs another explanation. In the cube model, for example, a student might correctly count three matching pieces but miss what happens to their volume when one edge doubles.</p>
   <ol class="flow">
-    <li><span class="flow-step">1</span><strong>Diagnose</strong><span>Identify misunderstandings early, from formative and summative evidence.</span></li>
-    <li><span class="flow-step">2</span><strong>Feed back</strong><span>Timely, specific, actionable feedback — honest and supportive.</span></li>
-    <li><span class="flow-step">3</span><strong>Next steps</strong><span>Students see clearly what to do next to improve.</span></li>
-    <li><span class="flow-step">4</span><strong>Reflect</strong><span>Students become more aware of their own strengths and areas for development.</span></li>
+    <li><span class="flow-step">1</span><strong>Look closely</strong><span>I check the first attempt and ask the student to show me what they counted.</span></li>
+    <li><span class="flow-step">2</span><strong>Ask a question</strong><span>Which edge doubled? What happened to the volume of one piece?</span></li>
+    <li><span class="flow-step">3</span><strong>Revisit the idea</strong><span>In the next lesson, we connect a sketch of the three pieces to the coefficient in the expansion.</span></li>
+    <li><span class="flow-step">4</span><strong>Check independence</strong><span>With the hints removed, each student predicts what happens if that edge triples and explains why.</span></li>
   </ol>
   <a class="text-link related-links" href="/#classroom">Try an example and see the teacher view →</a>
 </div>
 
 <div class="pull-quote pull-quote-lg">
-  All students can make progress in mathematics when instruction is carefully structured, expectations are high, and feedback is honest and supportive.
+  The moment I look for is when a student can explain a new problem without the prompt they needed yesterday.
 </div>
 
 <div class="split-cards">
   <div class="page-card">
     <span class="section-eyebrow">Beyond the classroom</span>
-    <h2 class="plain">Extended Essay supervision</h2>
-    <p>As IBDP Extended Essay Coordinator, I apply the same principles to supervising independent research: clear milestones, honest feedback, and structured reflection help students move from an initial idea to a focused research question, and from a first draft to a piece of writing they can be proud of.</p>
+    <h2 class="plain">Extended Essay coordination</h2>
+    <p>I encourage students to bring a decision to their reflection meetings. Which source changed their argument? Why did they narrow the question? Their answers help supervisors give feedback while the student stays responsible for the research.</p>
   </div>
   <div class="page-card">
     <span class="section-eyebrow">Always developing</span>
-    <h2 class="plain">A reflective profession</h2>
-    <p>My philosophy continues to grow through experience, collaboration, and ongoing professional learning. My goal is not only to help students succeed in mathematics, but also to help them become thoughtful, resilient, and confident learners.</p>
+    <h2 class="plain">Learning from colleagues</h2>
+    <p>When I compare student work with a colleague, I’m interested in the step we read differently. Did the student choose a sound method but leave their reasoning unwritten? That distinction changes the feedback I give and the questions I plan.</p>
   </div>
 </div>
