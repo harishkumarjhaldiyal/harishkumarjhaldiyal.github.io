@@ -9,6 +9,11 @@ description: Harish Kumar teaches Grades 9–12 mathematics in Hong Kong, coordi
   <h1>Harish <em>Kumar</em></h1>
   <p style="margin-top:-0.6rem;color:var(--text-muted);font-weight:600;">IBDP Extended Essay Coordinator | IB Mathematics AA &amp; AI Teacher | High School Mathematics Teacher</p>
 
+  <h2>Profile</h2>
+  <p>I teach Grades 9–12 at Stamford American School Hong Kong, including IBDP Mathematics AA and AI. I also coordinate the Extended Essay for around 165 students across two cohorts, working with 23 supervisors.</p>
+  <p>I built the gradebook and dashboard now used by Stamford’s entire high school mathematics department. In my classroom, I use interactive models and formative assessment to see how students reason.</p>
+  <p>I’ve worked in education for eight years, including more than four years of full-time secondary teaching.</p>
+
   <div class="contact-grid" style="margin-top:1rem;">
     <div class="contact-tile"><div class="ct-label">Location</div><div class="ct-value">Hong Kong</div></div>
     <div class="contact-tile"><div class="ct-label">LinkedIn</div><div class="ct-value"><a href="https://linkedin.com/in/harishjhaldiyal" target="_blank" rel="noopener">linkedin.com/in/harishjhaldiyal</a></div></div>
@@ -16,14 +21,10 @@ description: Harish Kumar teaches Grades 9–12 mathematics in Hong Kong, coordi
   </div>
 
   <p style="margin-top:1.3rem;color:var(--text-muted);font-size:0.92rem;">
-    Phone number, email, and a full PDF copy of this CV are shared directly with schools and recruiters on request — please reach out via the <a href="{{ '/contact.html' | relative_url }}">contact form</a> or <a href="https://linkedin.com/in/harishjhaldiyal" target="_blank" rel="noopener">LinkedIn</a>.
+    Schools and recruiters can request my full CV and contact details via the <a href="{{ '/contact.html' | relative_url }}">contact form</a> or <a href="https://linkedin.com/in/harishjhaldiyal" target="_blank" rel="noopener">LinkedIn</a>.
   </p>
 
   <p style="margin-top:0.6rem;"><strong>Registered Teacher, Hong Kong · Permanent Resident, Hong Kong</strong></p>
-
-  <h2>Profile</h2>
-  <p>I’m a Hong Kong-registered mathematics teacher with eight years in education, including more than four years of full-time secondary teaching. At Stamford American School Hong Kong, I teach Grades 9–12, including IBDP Mathematics AA and AI. I also coordinate the Extended Essay for around 165 students across two cohorts, working with 23 supervisors.</p>
-  <p>I use interactive models and formative assessment to make students’ mathematical thinking visible. I also built the gradebook and dashboard now used by Stamford’s entire high school mathematics department.</p>
 
   <h2>Professional Experience</h2>
   <div class="timeline">
@@ -91,7 +92,7 @@ description: Harish Kumar teaches Grades 9–12 mathematics in Hong Kong, coordi
       </div>
     </li>
     <li><strong>IB Math IA Compass</strong> — My Internal Assessment guide helps AA and AI students at Standard and Higher Level explore topics, refine research questions and assess their work against the criteria using worked examples. <a href="https://harishkumarjhaldiyal.github.io/ia-compass/" target="_blank" rel="noopener">View project →</a></li>
-    <li><strong>Integrity Tracker</strong> — I built a tool for the high school that checks document histories each night for large edits, external collaborators and late-night changes. Teachers review the context of each flag before deciding how to respond. <a href="https://harishkumarjhaldiyal.github.io/ia-integrity-tracker/" target="_blank" rel="noopener">View project →</a></li>
+    <li><strong>Integrity Tracker</strong> — I built this tool for the whole high school. It checks document histories each night for large edits, external collaborators and late-night changes. Teachers review the context of each flag before deciding how to respond. <a href="https://harishkumarjhaldiyal.github.io/ia-integrity-tracker/" target="_blank" rel="noopener">View project →</a></li>
     <li><strong>Cover Teachers</strong> — I piloted this cover system with school leadership on a timetable of 51 teachers and 662 entries. It matches teachers to subjects, balances cover duties and prepares Outlook drafts. <a href="https://harishkumarjhaldiyal.github.io/cover-teachers/" target="_blank" rel="noopener">View project →</a></li>
     <li><strong>Leadership Compass OS</strong> — I designed an offline prototype for school leaders to review curriculum planning, EE progress, pastoral concerns and follow-up responsibilities each week. <a href="https://harishkumarjhaldiyal.github.io/leadership-compass/" target="_blank" rel="noopener">View project →</a></li>
   </ul>

@@ -27,8 +27,10 @@ title: About Me
 
   <h2>Classroom culture</h2>
   <p>
-    I want students to feel comfortable bringing me half a solution. When someone is reluctant to contribute, I check in privately and ask what would help them join in. Three years as a homeroom teacher taught me how much I can learn from families, counsellors and colleagues who see a student in different settings.
+    I want students to feel comfortable bringing me half a solution. One student used to stop as soon as a problem looked unfamiliar. I paired them with a classmate who was also stuck. With a few prompts, they worked it out together.
   </p>
+  <p>After class, we talked privately about giving an idea time to develop. The change I noticed in later lessons was small but important. The student kept trying even when the first step wasn’t obvious.</p>
+  <p>Three years as a homeroom teacher taught me how much I can learn from families, counsellors and colleagues who see a student in different settings.</p>
 
   <h2>Beyond my classroom</h2>
   <p>
@@ -41,7 +43,7 @@ title: About Me
     Since August 2026, alongside my teaching, I’ve coordinated the Extended Essay for around 165 students across two cohorts, working with 23 supervisors. I guide students from their first research question through to the final reflection and submission.
   </p>
   <p>
-    A missed deadline tells me when to check in. It takes a conversation to find out why. I work with the student, their supervisor and the DP Coordinator to agree on a manageable next step. Sometimes that means supervised writing time or following up with the family.
+    A missed deadline tells me when to check in. It takes a conversation to find out why. I work with the student, their supervisor and the DP Coordinator to agree on a manageable next step. For example, after a student missed research sessions, we arranged supervised writing time and the DP Coordinator contacted the family.
   </p>
 
   <h2>What this portfolio offers</h2>

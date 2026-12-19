@@ -133,7 +133,7 @@ footer{text-align:center;color:var(--faint);font-size:12.5px;padding:14px 0 30px
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" href="/assets/img/icon-192.png" sizes="192x192"><link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png"><script src="demo.js"></script><style>.demo-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:12px 24px;background:#eff6ff;color:#1e3a5f;font:13px/1.5 Inter,sans-serif;border-bottom:1px solid #cbd5e1}.demo-bar a{color:#1d4ed8;font-weight:600}.demo-bar button{background:white;color:#1e3a5f;border:1px solid #cbd5e1;border-radius:6px;padding:5px 10px;cursor:pointer}.demo-bar span{flex-basis:100%} @media(max-width:480px){.demo-bar{padding:10px 12px;gap:8px 12px}.demo-bar strong{flex-basis:100%;order:-1}} </style></head>
-<body><nav class="demo-bar" aria-label="Portfolio demo"><a href="/projects.html">← Portfolio</a><strong>Interactive demo · Fictional students</strong><a href="./">Workbook</a><a href="tracker.html">Live tracker</a><button type="button" id="demoReset">Reset demo</button><span>Fictional sample attempts cover every section. Your practice updates Demo Learner in this browser.</span></nav>
+<body><nav class="demo-bar" aria-label="Portfolio demo"><a href="/projects.html">← Portfolio</a><strong>Interactive demo · Fictional students</strong><a href="./">Workbook</a><a href="tracker.html">Live tracker</a><button type="button" id="demoReset">Reset demo</button><span>Demo Learner shows your work in this browser. The eight fictional classmates have sample answers for every section.</span></nav>
 <div class="band"><div class="in">
   <div>
     <div class="live"><span class="dot" id="dot"></span><span id="liveTxt">Connecting</span></div>
@@ -353,7 +353,7 @@ function draw() {
     h += '</tr></thead><tbody>';
     students.forEach(function (s) {
       const pct = Math.round(100 * s._done / allParts);
-      h += '<tr><td class="sticky name"><div class="n" data-student="' + esc(s.email) + '">' + esc(nameOf(s)) + '</div><div class="m"><span class="act' + (s._active ? ' on' : '') + '"></span><div class="mini"><i style="width:' + pct + '%"></i></div>' + s._done + '/' + allParts + ' · ' + ago(s.lastActive, now) + '</div></td>';
+      h += '<tr><td class="sticky name"><div class="n" data-student="' + esc(s.email) + '">' + esc(nameOf(s)) + '</div><div class="m"><span class="act' + (s._active ? ' on' : '') + '"></span><div class="mini"><i style="width:' + pct + '%"></i></div>' + s._done + '/' + allParts + ' · ' + (s.lastActive ? ago(s.lastActive, now) : 'Not started') + '</div></td>';
       parts.forEach(function (p, i) {
         const k = s.email + '|' + p.q + '|' + p.p;
         const pr = idx[k];
@@ -473,7 +473,7 @@ document.addEventListener('click', function (e) {
       const w = T.data.working.filter(function (x) { return x.email === email && x.q === q && x.text.trim(); })[0];
       return w ? '<h4>' + q + '</h4><div class="workbox">' + esc(w.text) + '</div>' : '';
     }).join('');
-    openDrawer(nameOf(s), T.hide ? s.cls : s.cls + ' · ' + email + ' · first seen ' + when(s.firstSeen), html || '<div style="color:var(--muted)">No working written yet.</div>');
+    openDrawer(nameOf(s), T.hide ? s.cls : s.cls + ' · ' + email + (s.firstSeen ? ' · first seen ' + when(s.firstSeen) : ' · Not started'), html || '<div style="color:var(--muted)">No working written yet.</div>');
   }
 });
 
@@ -483,5 +483,5 @@ window.addEventListener('storage',function(e){if(e.key===BinomialDemo.key)load()
 load();
 T.timer = setInterval(function () { if (!document.hidden) load(); }, T.refreshMs);
 </script>
-<script>document.getElementById('demoReset').onclick=function(){if(confirm('Reset your demo answers and working?')){BinomialDemo.call('resetMyAnswers',[]);location.reload();}};</script><script data-goatcounter="https://harishkumar-portfolio.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body>
+<script>document.getElementById('demoReset').onclick=function(){if(confirm('Reset your demo answers and working? Fictional classmates will remain.')){BinomialDemo.call('resetMyAnswers',[]);location.reload();}};</script><script data-goatcounter="https://harishkumar-portfolio.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body>
 </html>

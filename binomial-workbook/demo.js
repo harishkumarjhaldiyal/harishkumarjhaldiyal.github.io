@@ -544,30 +544,65 @@ function answerText_(f) {
 const KEY='portfolio:binomial:v1';
 const EMAIL='demo.learner@example.invalid';
 const student={name:'Demo Learner',cls:'11 AA SL'};
-function seedLearner(s){
-  const parts=QUESTIONS.flatMap(q=>q.parts.map(p=>({q:q.id,p})));
-  parts.forEach(({q,p},i)=>{
-    const key=q+'|'+p.id;
-    if(s.progress[key])return;
-    const at=new Date(Date.now()-(parts.length-i+20)*6000).toISOString();
+function emptyLearner(){return {version:2,progress:{},working:{},history:[]};}
+
+// Older demos inserted a wrong answer per part, timed exactly six seconds apart.
+// Identify the generated batch, never a lone wrong answer. Keep visitors' retries,
+// worked solutions and notes. Save the new format on their next edit.
+function removeSampleAttempts(s){
+  const samples=new Map();
+  let index=0;
+  for(const q of QUESTIONS)for(const p of q.parts){
     const response=p.fields.map(f=>f.type==='choice'?'Not sure':String(Number(f.ans)+1)).join(' ; ');
-    s.progress[key]={status:'trying',attempts:1,wrong:1,solutionViewed:false,last:response,updated:at};
-    s.history.push({email:EMAIL,q,part:p.id,at,response,result:'Incorrect',attempt:1});
+    samples.set(q.id+'|'+p.id,{offset:index++*6000,response});
+  }
+  const candidates=[];
+  for(const h of s.history){
+    const key=h.q+'|'+h.part, sample=samples.get(key);
+    if(sample && h.email===EMAIL && h.attempt===1 && h.result==='Incorrect' && h.response===sample.response){
+      candidates.push({key,h,start:Date.parse(h.at)-sample.offset});
+    }
+  }
+  const seeded=new Map();
+  for(const row of candidates){
+    if(candidates.some(other=>other.key!==row.key && Math.abs(other.start-row.start)<100)){
+      seeded.set(row.key,row.h);
+    }
+  }
+  for(const key of seeded.keys()){
+    const pr=s.progress[key];
+    if(!pr)continue;
+    if(pr.attempts===1)delete s.progress[key];
+    else {pr.attempts--;pr.wrong=Math.max(0,pr.wrong-1);}
+  }
+  s.history=s.history.filter(h=>{
+    const sample=seeded.get(h.q+'|'+h.part);
+    if(sample===h)return false;
+    if(sample)h.attempt--;
+    return true;
   });
+  s.version=2;
   return s;
 }
-function read(){try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.progress&&s.working&&Array.isArray(s.history))return seedLearner(s);}catch(e){}return seedLearner({progress:{},working:{},history:[]});}
+function read(){
+  try{
+    const s=JSON.parse(localStorage.getItem(KEY)||'null');
+    if(s && s.progress && s.working && Array.isArray(s.history))return s.version>=2?s:removeSampleAttempts(s);
+  }catch(e){}
+  return emptyLearner();
+}
 function write(s){try{localStorage.setItem(KEY,JSON.stringify(s));}catch(e){throw new Error('Your browser could not save this demo. Allow local storage and try again.');}}
 function bootstrap(){const s=read();return {bank:publicBank_(),email:EMAIL,student,classes:CONFIG.CLASSES,teacher:true,trackerUrl:'tracker.html',triesBeforeSolution:3,progress:s.progress,working:s.working,solutions:unlockedSolutions_(s.progress),hints:hintsFor_(s.progress)};}
 function submit(q,p,values){const part=findPart_(q,p),res=checkResponse_(part,values);if(res.status==='invalid')return res;const s=read(),k=q+'|'+p,old=s.progress[k]||{attempts:0,wrong:0};if(old.status==='correct')return {status:'correct',already:true,attempts:old.attempts,wrong:old.wrong,solution:part.solution};const at=new Date().toISOString(),wrong=old.wrong+(res.status==='wrong'?1:0);const pr={status:res.status==='correct'?'correct':old.solutionViewed?'viewed':'trying',attempts:old.attempts+1,wrong,solutionViewed:!!old.solutionViewed,last:values.map(v=>String(v).slice(0,40)).join(' ; '),updated:at};s.progress[k]=pr;s.history.push({email:EMAIL,q,part:p,at,response:pr.last,result:res.status==='correct'?'Correct':'Incorrect',attempt:pr.attempts});write(s);return {...res,attempts:pr.attempts,wrong,viewed:pr.solutionViewed,...(res.status==='correct'?{solution:part.solution}:{hints:hintsUpTo_(part,wrong),canReveal:wrong>=3})};}
 function reveal(q,p){const s=read(),pr=s.progress[q+'|'+p];if(!pr||(pr.status!=='correct'&&pr.wrong<3))throw new Error('Try the question three times first.');if(pr.status!=='correct'){pr.status='viewed';pr.solutionViewed=true;pr.updated=new Date().toISOString();s.history.push({email:EMAIL,q,part:p,at:pr.updated,response:'',result:'Solution viewed',attempt:pr.attempts});write(s);}return {solution:findPart_(q,p).solution};}
 function tracker(){const s=read(),now=Date.now(),iso=(mins)=>new Date(now-mins*60000).toISOString();const students=[],progress=[],working=[],history=[];const parts=QUESTIONS.flatMap(q=>q.parts.map(p=>({q:q.id,p:p.id,section:q.section,tag:partTag_(q,p),stem:q.stem,prompt:p.prompt,answer:p.fields.map(answerText_).join(', ')})));
  for(let i=0;i<8;i++){const email='fictional.'+(i+1)+'@example.invalid',name='Fictional Student '+String(i+1).padStart(2,'0');students.push({email,name,cls:'11 AA SL',firstSeen:iso(35),lastActive:iso(1+((i*3+parts.length-1)%8)*.08)});for(let j=0;j<parts.length;j++){const pt=parts[j],part=findPart_(pt.q,pt.p),mode=(i+j)%(pt.section==='exam'?5:7),status=mode===0?'trying':mode===1?'viewed':'correct',wrong=mode===0?3:mode===1?3:mode===2?1:0,attempts=status==='correct'?wrong+1:3,wrongResponse=part.fields.map(f=>f.type==='choice'?'Not sure':String(Number(f.ans)+1)).join(' ; '),last=status==='correct'?part.fields.map(answerText_).join(' ; '):wrongResponse,updated=iso(1+(parts.length-1-j)*.18+((i*3+j)%8)*.08);progress.push({email,q:pt.q,p:pt.p,status,attempts,wrong,viewed:status==='viewed',last,updated});for(let a=1;a<=attempts;a++)history.push({email,q:pt.q,part:pt.p,at:updated,response:a===attempts&&status==='correct'?last:wrongResponse,result:a===attempts&&status==='correct'?'Correct':'Incorrect',attempt:a});if(status==='viewed')history.push({email,q:pt.q,part:pt.p,at:updated,response:'',result:'Solution viewed',attempt:attempts});}working.push({email,q:'P1',text:'I added neighbouring entries in row 7 to find row 8.',updated:iso(i+1)});}
- students.push({email:EMAIL,...student,firstSeen:iso(0),lastActive:Object.values(s.progress).map(p=>p.updated).sort().pop()||iso(0)});
+ const activity=[s.history[0]?.at,s.workingAt,...Object.values(s.progress).map(p=>p.updated)].filter(Boolean).sort();
+ students.push({email:EMAIL,...student,firstSeen:activity[0]||'',lastActive:activity.at(-1)||''});
  for(const [k,p] of Object.entries(s.progress)){const [q,part]=k.split('|');progress.push({email:EMAIL,q,p:part,...p,viewed:!!p.solutionViewed});}for(const [q,text] of Object.entries(s.working))working.push({email:EMAIL,q,text,updated:s.workingAt||iso(0)});history.push(...s.history);
  const counts={},wrongTop={};for(const h of history){if(h.result!=='Incorrect')continue;const k=h.q+'|'+h.part;counts[k]??={};counts[k][h.response]=(counts[k][h.response]||0)+1;}for(const [k,v] of Object.entries(counts))wrongTop[k]=Object.entries(v).sort((a,b)=>b[1]-a[1]).slice(0,3);
  return {title:CONFIG.TITLE,course:CONFIG.COURSE,classes:CONFIG.CLASSES,activeMinutes:10,sections:SECTIONS.map(s=>({id:s.id,title:s.title,short:s.short})),parts,students,progress,working,wrongTop,history,serverTime:iso(0)};}
-const methods={getBootstrap:bootstrap,submitAnswer:submit,revealSolution:reveal,getTrackerData:tracker,registerStudent:()=>student,saveWorking:(q,text)=>{findQuestion_(q);const s=read();s.working[q]=String(text).slice(0,5000);s.workingAt=new Date().toISOString();write(s);return {saved:true,at:s.workingAt};},resetMyAnswers:()=>{write({progress:{},working:{},history:[]});return {reset:true};},getAttemptHistory:(email,q,p)=>tracker().history.filter(h=>h.email===email&&h.q===q&&(!p||h.part===p))};
+const methods={getBootstrap:bootstrap,submitAnswer:submit,revealSolution:reveal,getTrackerData:tracker,registerStudent:()=>student,saveWorking:(q,text)=>{findQuestion_(q);const s=read();s.working[q]=String(text).slice(0,5000);s.workingAt=new Date().toISOString();write(s);return {saved:true,at:s.workingAt};},resetMyAnswers:()=>{write(emptyLearner());return {reset:true};},getAttemptHistory:(email,q,p)=>tracker().history.filter(h=>h.email===email&&h.q===q&&(!p||h.part===p))};
 window.BinomialDemo={key:KEY,call:(name,args)=>{if(!Object.hasOwn(methods,name))throw new Error('Unknown demo action');return methods[name](...args);}};
 
 })();

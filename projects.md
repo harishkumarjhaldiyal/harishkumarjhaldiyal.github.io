@@ -55,7 +55,7 @@ title: Digital Innovation Projects
 <div data-category="classroom coordination" class="feature-card feature-integrity has-shot">
   <a class="fc-shot" href="{{ '/ia-integrity-tracker/' | relative_url }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/img/projects/ia-integrity-tracker.jpg' | relative_url }}" alt="Integrity Tracker explaining its three review checks, above the tracker table (fictional data)" width="1440" height="900" loading="lazy"></a>
   <div class="fc-body">
-    <span class="fc-eyebrow">Production Tool · For All Teachers</span>
+    <span class="fc-eyebrow">Production Tool · High School Teachers</span>
     <h3>Integrity Tracker</h3>
     <p>I built this tool for the whole high school. Each night, it uses three rule-based checks to flag large changes in word count, collaborators outside the school and late-night edits. A teacher reviews the context and asks the student about their writing process before drawing any conclusions. Try reviewing a fictional document to see what information the teacher receives.</p>
     <a href="{{ '/ia-integrity-tracker/' | relative_url }}" target="_blank" rel="noopener" class="fc-cta">Open Integrity Tracker →</a>
