@@ -2375,6 +2375,23 @@ tbody tr:hover { background: #fbfaf5; }
 #footer { margin-left: 0; }
 @media (min-width: 761px) and (max-width: 800px) { #filter-bar { margin-left: 200px; } }
 
+/* Keep all filters together when the sidebar or a narrow viewport limits the row. */
+@media (max-width: 960px) {
+  #filter-bar {
+    padding: 10px 14px !important;
+    display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.1fr) minmax(0, .9fr);
+    gap: 8px;
+  }
+  #search-input, .filter-select { width: 100%; min-width: 0; min-height: 44px; }
+  #search-input { grid-column: 1 / -1; max-width: none; font-size: 16px; }
+  #filter-bar .filter-sep, #filter-label { display: none; }
+  .filter-select {
+    -webkit-appearance: none; appearance: none;
+    padding: 8px 22px 8px 9px;
+    background: var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M2 2l4 4 4-4' fill='none' stroke='%23475569' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 8px center / 11px 8px;
+  }
+}
+
 /* ── Phone layout (≤760px): header stacks, sidebar becomes a swipeable tab row, content full width ── */
 @media (max-width: 760px) {
   #header {
@@ -2404,10 +2421,7 @@ tbody tr:hover { background: #fbfaf5; }
   #sidebar .nav-item .nav-icon { display: none; }
 
   #main { margin: 0 !important; min-height: 0; }
-  #filter-bar { position: static; padding: 10px 14px !important; }
-  #search-input { min-width: 0; width: 100%; flex-basis: 100%; }
-  #filter-bar .filter-sep, #filter-label { display: none; }
-  .filter-select { flex: 1; min-width: 0; }
+  #filter-bar { position: static; }
 
   #content { padding: 16px 14px !important; }
   .section-header { padding: 22px 20px 20px !important; border-radius: 18px; margin-bottom: 18px !important; }
@@ -2423,6 +2437,11 @@ tbody tr:hover { background: #fbfaf5; }
   .card table, .section table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .action-toolbar { flex-wrap: wrap; gap: 8px; }
   img, svg, canvas { max-width: 100%; }
+}
+@media (max-width: 359px) {
+  #role-selector, .btn-reset { padding-inline: 7px; }
+  #filter-bar { gap: 6px; padding-inline: 10px !important; }
+  .filter-select { font-size: 12px; padding-inline: 6px 18px; background-position: right 5px center; }
 }
 </style>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -2484,24 +2503,24 @@ tbody tr:hover { background: #fbfaf5; }
 
 <!-- FILTER BAR -->
 <div id="filter-bar">
-  <input type="text" id="search-input" placeholder="Search the current section…" oninput="applyFilters()">
+  <input type="text" id="search-input" aria-label="Search the current section" placeholder="Search the current section…" oninput="applyFilters()">
   <div class="filter-sep"></div>
   <span id="filter-label">Filter</span>
-  <select class="filter-select" id="filter-status" onchange="applyFilters()">
+  <select class="filter-select" id="filter-status" aria-label="Filter by status" onchange="applyFilters()">
     <option value="">All Statuses</option>
     <option value="On Track">On Track</option>
     <option value="Monitor">Monitor</option>
     <option value="At Risk">At Risk</option>
     <option value="Overdue">Overdue</option>
   </select>
-  <select class="filter-select" id="filter-priority" onchange="applyFilters()">
+  <select class="filter-select" id="filter-priority" aria-label="Filter by priority" onchange="applyFilters()">
     <option value="">All Priorities</option>
     <option value="Urgent">Urgent</option>
     <option value="High">High</option>
     <option value="Medium">Medium</option>
     <option value="Low">Low</option>
   </select>
-  <select class="filter-select" id="filter-risk" onchange="applyFilters()">
+  <select class="filter-select" id="filter-risk" aria-label="Filter by risk" onchange="applyFilters()">
     <option value="">All Risks</option>
     <option value="Green">Green</option>
     <option value="Amber">Amber</option>

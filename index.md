@@ -11,5 +11,4 @@ description: Explore Harish Kumar’s mathematics classroom, IB Extended Essay l
 {% include research.html %}
 {% include work.html %}
 {% include journey.html %}
-{% include tour.html %}
 </div>

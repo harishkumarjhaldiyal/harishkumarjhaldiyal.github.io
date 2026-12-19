@@ -269,6 +269,4 @@
       trace(start);
     }
   });
-  // Reuse the same geometry in the opt-in introduction.
-  window.makePortfolioCube=cube;
 })();

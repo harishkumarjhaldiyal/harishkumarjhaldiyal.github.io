@@ -643,9 +643,10 @@ input[type=range]::-moz-range-thumb{
 .drawer-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
 .drawer-head h3{font-size:1.3rem;font-weight:800}
 .x-btn{
-  width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;
+  width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;
   background:var(--glass-2);border:1px solid var(--stroke);transition:background .2s;
 }
+.x-btn svg,.input-eye button svg{width:20px;height:20px}
 .x-btn:hover{background:rgba(255,107,107,.2)}
 .drawer-sec{margin-top:26px}
 .drawer-sec h5{
@@ -657,7 +658,7 @@ input[type=range]::-moz-range-thumb{
 }
 .key-status .dot{width:9px;height:9px;border-radius:50%}
 .dot-ok{background:#00d4aa;box-shadow:0 0 10px #00d4aa}
-.dot-no{background:#ff6b6b;box-shadow:0 0 10px #ff6b6b}
+.dot-no{background:var(--ink-faint)}
 .about-box{
   padding:16px;border-radius:13px;font-size:.88rem;color:var(--ink-dim);
   background:var(--glass-2);border:1px solid var(--stroke);
@@ -671,15 +672,17 @@ input[type=range]::-moz-range-thumb{
 
 /* toast */
 #toast{
-  position:fixed;left:50%;bottom:34px;transform:translate(-50%,140%);
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,calc(100% + 36px));
+  pointer-events:none;opacity:0;
   z-index:95;padding:14px 22px;border-radius:14px;
   display:flex;align-items:center;gap:11px;max-width:90vw;
   background:rgba(20,12,30,.96);backdrop-filter:blur(16px);
   border:1px solid var(--stroke);box-shadow:var(--shadow);
-  transition:transform .45s cubic-bezier(.3,.8,.2,1);
+  transition:transform .45s cubic-bezier(.3,.8,.2,1),opacity .25s;
 }
-#toast.show{transform:translate(-50%,0)}
+#toast.show{transform:translate(-50%,0);opacity:1}
 #toast .ic{flex-shrink:0;width:22px;height:22px}
+#toast.info .ic{display:none}
 #toast.err{border-color:rgba(255,107,107,.5)}
 #toast.err .ic svg{stroke:#ff6b6b}
 #toast.ok{border-color:rgba(0,212,170,.5)}
@@ -739,7 +742,8 @@ footer{
   .stat-row{grid-template-columns:repeat(2,1fr)}
   .marks-grid{grid-template-columns:repeat(3,1fr)}
   main{padding-top:150px}
-  #navbar{flex-wrap:wrap}
+  #navbar{flex-wrap:wrap;gap:12px}
+  .gear{margin-left:auto}
   .nav-tabs{order:3;width:100%;margin-left:0}
 }
 @media(max-width:620px){
@@ -751,6 +755,20 @@ footer{
   .tl-steps{flex-direction:column;gap:18px}
   .tl-track,.tl-fill{display:none}
   .verdict{flex-direction:column;text-align:center}
+  .crit.open .crit-body{max-height:none}
+}
+@media(max-width:480px){
+  #navbar{column-gap:8px}
+  .nav-brand{gap:7px}
+  .nav-brand b{font-size:1rem}
+  .course-pill{padding:7px 10px;gap:6px}
+  #tab-criteria .card-pad-lg{padding:18px}
+  .crit-head{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px 12px;padding:18px 16px}
+  .crit-head h4{font-size:1rem;overflow-wrap:anywhere}
+  .crit-ic{grid-row:1 / 3;align-self:start;width:38px;height:38px}
+  .crit-marks{grid-column:2;margin:0;justify-self:start;padding:3px 9px}
+  .crit-chev{grid-column:3;grid-row:1 / 3}
+  .crit-body-in{padding:4px 16px 18px}
 }
 </style>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -795,7 +813,7 @@ footer{
       <span class="dot"></span><span id="pillText">AA SL</span>
     </div>
     <div class="nav-tabs" id="navTabs"></div>
-    <button class="gear" id="gearBtn" title="Settings">
+    <button class="gear" id="gearBtn" title="Settings" aria-label="Settings" aria-controls="drawer" aria-haspopup="dialog">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <circle cx="12" cy="12" r="3"></circle>
         <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
@@ -830,27 +848,27 @@ footer{
 
 <!-- ============ SETTINGS DRAWER ============ -->
 <div id="scrim"></div>
-<aside id="drawer">
+<aside id="drawer" role="dialog" aria-modal="true" aria-label="Settings" inert>
   <div class="drawer-head">
     <h3>Settings</h3>
-    <button class="x-btn" id="drawerClose">
+    <button class="x-btn" id="drawerClose" aria-label="Close settings">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"></path></svg>
     </button>
   </div>
-  <p style="color:var(--ink-dim);font-size:.88rem">Set up the AI assistant once. Your key is stored only in this browser.</p>
+  <p style="color:var(--ink-dim);font-size:.88rem">Explore the course overview, assessment criteria and examples without a key. Add a Gemini API key only if you want AI assistance.</p>
 
   <div class="drawer-sec">
-    <h5>AI API Key</h5>
+    <h5><label for="apiKeyInput">Gemini API key (optional)</label></h5>
     <div class="input-eye">
-      <input type="password" class="field" id="apiKeyInput" placeholder="Paste your AI API key…" autocomplete="off">
+      <input type="password" class="field" id="apiKeyInput" placeholder="Paste your key…" autocomplete="off">
       <button id="eyeBtn" title="Show / hide">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"></path><circle cx="12" cy="12" r="3"></circle></svg>
       </button>
     </div>
-    <div class="key-status" id="keyStatus"><span class="dot dot-no"></span><span>No key saved — AI features disabled</span></div>
+    <div class="key-status" id="keyStatus"><span class="dot dot-no"></span><span>AI assistance is off</span></div>
     <button class="btn" id="saveKeyBtn" style="margin-top:14px;width:100%">Save API Key</button>
     <p style="color:var(--ink-faint);font-size:.78rem;margin-top:10px;line-height:1.5">
-      Get a free key at aistudio.google.com/apikey. Your key is stored only in this browser’s localStorage — clearing browser data removes it.
+      You can get a key at aistudio.google.com/apikey. This browser saves your key locally. AI requests send the key and your prompt to Google. Avoid sharing personal information.
     </p>
   </div>
 
@@ -877,7 +895,7 @@ footer{
 </aside>
 
 <!-- ============ TOAST ============ -->
-<div id="toast">
+<div id="toast" role="status">
   <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#00d4aa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg></span>
   <span class="tx">Saved</span>
 </div>
@@ -1299,7 +1317,6 @@ async function callAI(systemPrompt,userOrContents){
 
 function friendlyError(err){
   const m=(err&&err.message)||'';
-  if(m==='NO_KEY')   return {t:'API key required',d:'Open Settings (the gear icon, top right) and paste your AI API key to enable this feature. A free key is available at aistudio.google.com/apikey.'};
   if(m==='NETWORK')  return {t:'Connection problem',d:'Could not reach the AI service. Check your internet connection and try again.'};
   if(m==='BAD_KEY')  return {t:'AI assistant unavailable',d:'The app’s AI access was not accepted. Please contact the teacher who shared this file.'};
   if(m==='RATE')     return {t:'Rate limit reached',d:'The AI assistant allows only a few requests per minute. The app already waited and retried once — please pause for about a minute, then try again.'};
@@ -1311,6 +1328,11 @@ function friendlyError(err){
   return {t:'Something went wrong',d:m||'An unexpected error occurred. Please try again.'};
 }
 function errBoxHtml(err){
+  if(err.message==='NO_KEY'){
+    return '<div class="about-box" role="status">This tool uses optional AI assistance. You can browse examples without a key.'+
+      '<div style="margin-top:12px"><button class="link-btn" onclick="switchTab(\'examples\')">Browse examples</button> · '+
+      '<button class="link-btn" onclick="openDrawer()">Open settings</button></div></div>';
+  }
   const f=friendlyError(err);
   return '<div class="err-box fade-up">'+
     '<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4M12 16h.01"></path></svg>'+
@@ -1410,9 +1432,6 @@ function openApp(){
   renderAllTabs();
   switchTab('overview');
   window.scrollTo(0,0);
-  if(!state.apiKey){
-    setTimeout(()=>{openDrawer();toast('Add your AI API key in Settings to unlock the AI features','ok');},1000);
-  }
 }
 
 /* ============================================================
@@ -1697,7 +1716,7 @@ async function sendCoach(critId){
   const inp=$('#coach-in-'+critId);
   const q=(inp.value||'').trim();
   if(!q)return;
-  if(!state.apiKey){toast('Add your API key in Settings to use this feature','err');openDrawer();return;}
+  if(!state.apiKey){toast('For AI replies, add a Gemini key in Settings.','info');return;}
   const hist=state.coachHistory[critId]||(state.coachHistory[critId]=[]);
   hist.push({role:'user',text:q});
   inp.value='';
@@ -1841,7 +1860,7 @@ function renderDiscover(){
    '<div class="page-head">'+
      '<div class="eyebrow">Interest Explorer · '+esc(c.code)+'</div>'+
      '<h2 class="grad-text" style="display:inline-block">No idea where to start?</h2>'+
-     '<p>Answer five quick questions and the Compass will match your interests to six personalised '+esc(c.code)+' exploration topics.</p>'+
+     '<p>Answer five quick questions and the Compass will match your interests to six personalised '+esc(c.code)+' exploration topics. Generating suggestions requires a Gemini key.</p>'+
    '</div>'+
    '<div id="discoverStage"></div>';
   state.discoverStep=0;state.discoverAnswers={};
@@ -1900,7 +1919,7 @@ async function discoverGenerate(){
   const stage=$('#discoverStage');
   if(!state.apiKey){
     stage.innerHTML=errBoxHtml(new Error('NO_KEY'))+
-      '<div style="text-align:center;margin-top:18px"><button class="btn btn-ghost" onclick="renderDiscover()">Start over</button></div>';
+      '<div style="text-align:center;margin-top:18px"><button class="btn btn-ghost" onclick="state.discoverStep--;discoverShow()">Back to my answers</button></div>';
     return;
   }
   const cyc=startCycler(stage,[
@@ -1985,7 +2004,7 @@ async function forgeGenerate(){
   const inp=$('#forgeInput'),stage=$('#forgeStage');
   const kw=(inp.value||'').trim();
   if(!kw){toast('Type a keyword or idea first','err');inp.focus();return;}
-  if(!state.apiKey){stage.innerHTML=errBoxHtml(new Error('NO_KEY'));openDrawer();return;}
+  if(!state.apiKey){stage.innerHTML=errBoxHtml(new Error('NO_KEY'));return;}
   const adv=advLabel(+$('#advSlider').value);
   const btn=$('#forgeBtn');btn.disabled=true;
   const cyc=startCycler(stage,[
@@ -2044,7 +2063,7 @@ async function valValidate(){
   const ctx=($('#valContext').value||'').trim();
   const stage=$('#valStage');
   if(!topic){toast('Paste your topic or research question first','err');$('#valTopic').focus();return;}
-  if(!state.apiKey){stage.innerHTML=errBoxHtml(new Error('NO_KEY'));openDrawer();return;}
+  if(!state.apiKey){stage.innerHTML=errBoxHtml(new Error('NO_KEY'));return;}
   const btn=$('#valBtn');btn.disabled=true;
   const cyc=startCycler(stage,[
     'Opening the examiner’s rubric…',
@@ -2272,7 +2291,7 @@ function mentorContents(){
 async function sendMentor(text){
   text=(text||'').trim();
   if(!text)return;
-  if(!state.apiKey){toast('Add your API key in Settings to use this feature','err');openDrawer();return;}
+  if(!state.apiKey){toast('For AI replies, add a Gemini key in Settings.','info');return;}
   state.mentorHistory.push({role:'user',text:text});
   const inp=$('#mentorInput');
   if(inp){inp.value='';inp.style.height='auto';}
@@ -2331,21 +2350,33 @@ function copyText(t){
 /* ============================================================
    SETTINGS DRAWER
    ============================================================ */
+let settingsTrigger;
 function openDrawer(){
+  settingsTrigger=document.activeElement;
+  $('#app').inert=true;
+  $('#drawer').inert=false;
   $('#drawer').classList.add('show');
+  $('#drawer').scrollTop=0;
+  $('#drawerClose').focus({preventScroll:true});
   $('#scrim').classList.add('show');
   let cur='';try{cur=localStorage.getItem(LS.key)||'';}catch(e){}
   const ak=$('#apiKeyInput');if(ak)ak.value=cur;
   updateKeyStatus();
 }
 function closeDrawer(){
+  if(!$('#drawer').classList.contains('show'))return;
   $('#drawer').classList.remove('show');
   $('#scrim').classList.remove('show');
+  $('#drawer').inert=true;
+  $('#app').inert=false;
+  $('#apiKeyInput').type='password';
+  const trigger=settingsTrigger && settingsTrigger.matches('button') ? settingsTrigger : $('#gearBtn');
+  trigger.focus({preventScroll:true});
 }
 function updateKeyStatus(){
   const s=$('#keyStatus');if(!s)return;
   const ready=!!(state.apiKey&&state.apiKey.trim());
-  const msg=ready?('Key saved — AI features ready'+(activeModel?' · '+activeModel:'')):'No key saved — AI features disabled';
+  const msg=ready?('Key saved — AI features ready'+(activeModel?' · '+activeModel:'')):'AI assistance is off';
   s.innerHTML='<span class="dot '+(ready?'dot-ok':'dot-no')+'"></span><span>'+esc(msg)+'</span>';
 }
 function saveKey(){
@@ -2368,7 +2399,7 @@ function resetApp(){
   location.reload();
 }
 function shareApp(){
-  const note='IB Math IA Compass by Mr. Harish Kumar — an intelligent IB Mathematics Internal Assessment guide for AA SL, AA HL, AI SL & AI HL. Open the single file "ib-math-ia-compass.html" in any modern browser. Students get topic discovery, an examiner-style validator, criterion coaching and an AI mentor — no setup required.';
+  const note='IB Math IA Compass by Mr. Harish Kumar — an IB Mathematics Internal Assessment guide for AA SL, AA HL, AI SL & AI HL. Browse course guidance, assessment criteria and examples without a key. AI assistance is optional and requires a Gemini key. https://harishkumarjhaldiyal.github.io/ia-compass/';
   copyText(note).then(ok=>toast(ok?'Share note copied — paste it to a colleague':'Copy failed — share the HTML file directly',ok?'ok':'err'));
 }
 
