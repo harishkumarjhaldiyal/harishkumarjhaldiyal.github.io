@@ -1430,7 +1430,9 @@ function setNav(id){
 function goTo(id){
   var el=$(id);if(!el)return;
   navLock=Date.now();setNav(id);
-  var y=el.getBoundingClientRect().top+window.pageYOffset-dashboardHeader.offsetHeight-12;
+  // Use the final layout position, independent of the panel's entrance animation.
+  var y=-dashboardHeader.offsetHeight-12;
+  for(var node=el;node;node=node.offsetParent)y+=node.offsetTop;
   window.scrollTo({top:id==='overview'?0:Math.max(0,y),behavior:RM?'auto':'smooth'});
 }
 Array.prototype.forEach.call(navBtns,function(b){b.addEventListener('click',function(e){e.preventDefault();goTo(b.getAttribute('data-go'))})});
