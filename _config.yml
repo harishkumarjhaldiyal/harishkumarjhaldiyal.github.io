@@ -1,6 +1,6 @@
 theme: jekyll-theme-cayman
 title: Harish Kumar
-description: Teaching portfolio of Harish Kumar — IBDP Extended Essay Coordinator and high school mathematics teacher in Hong Kong, with IB Diploma and Grades 9–12 mathematics, and six school tools designed and built.
+description: Teaching portfolio of Harish Kumar — IBDP Extended Essay Coordinator and high school mathematics teacher in Hong Kong, with IB Diploma and Grades 9–12 mathematics, and seven interactive education projects.
 url: "https://harishkumarjhaldiyal.github.io"
 show_downloads: false
 
@@ -11,7 +11,7 @@ defaults:
   - scope:
       path: ""
     values:
-      image: /assets/img/og-card.jpg
+      image: /assets/img/portfolio.jpg
 
 # Keep local maintenance records and credentials out of the generated site.
 exclude:

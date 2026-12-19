@@ -5,7 +5,7 @@ title: Teaching Philosophy
 
 <div class="page-card page-lead">
   <span class="section-eyebrow">Teaching Philosophy</span>
-  <h1>Clarity, challenge, and care</h1>
+  <h1>Clarity, challenge, <em>and care</em></h1>
   <p class="lead">
     I believe that effective teaching begins with clarity, purpose, and strong relationships. Students learn best when they understand what they are learning, why it matters, and how they can improve. In mathematics, I aim to create a classroom where students feel both supported and challenged: supported enough to take risks, ask questions, and learn from mistakes, and challenged enough to think deeply, communicate clearly, and develop true independence.
   </p>
@@ -65,6 +65,7 @@ title: Teaching Philosophy
     <li><span class="flow-step">3</span><strong>Next steps</strong><span>Students see clearly what to do next to improve.</span></li>
     <li><span class="flow-step">4</span><strong>Reflect</strong><span>Students become more aware of their own strengths and areas for development.</span></li>
   </ol>
+  <a class="text-link related-links" href="/#classroom">Try an example and see the teacher view →</a>
 </div>
 
 <div class="pull-quote pull-quote-lg">

@@ -5,7 +5,7 @@ title: Resume / CV
 
 <div class="page-card">
   <span class="section-eyebrow">Resume / CV</span>
-  <h1>Harish Kumar</h1>
+  <h1>Harish <em>Kumar</em></h1>
   <p style="margin-top:-0.6rem;color:var(--text-muted);font-weight:600;">IBDP Extended Essay Coordinator | IB Mathematics AA &amp; AI Teacher | High School Mathematics Teacher</p>
 
   <div class="contact-grid" style="margin-top:1rem;">
@@ -84,6 +84,8 @@ title: Resume / CV
     <li><strong>Maths Department Dashboard</strong> — Built a department gradebook and dashboard for Grades 9–12 mathematics, now used by the whole high school mathematics department, with summatives aligned to assessment objectives (AO1–AO4) in Grades 9–10 and DP paper marks converted through IB grade boundaries; it provides course overviews, cross-teacher alignment for moderation, needs-attention flags, student profiles and a nightly integrity check of Grade 12 Internal Assessment documents. The linked demo uses fictional data. <a href="https://harishkumarjhaldiyal.github.io/maths-dashboard/" target="_blank" rel="noopener">View project →</a></li>
     <li><strong>Leadership Compass OS</strong> — Developed an offline leadership prototype integrating curriculum coordination, EE oversight, pastoral follow-up, communication, accountability and weekly risk review. <a href="https://harishkumarjhaldiyal.github.io/leadership-compass/" target="_blank" rel="noopener">View project →</a></li>
   </ul>
+
+  <a class="text-link" href="/projects.html">Explore all seven projects, including the live workbook →</a>
 
   <h2>Education</h2>
   <div class="timeline">

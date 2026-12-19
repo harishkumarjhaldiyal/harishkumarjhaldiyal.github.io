@@ -5,10 +5,16 @@ title: Teaching Resources
 
 <div class="page-card page-lead">
   <span class="section-eyebrow">Teaching Resources</span>
-  <h1>Materials I design for my classroom</h1>
+  <h1>Materials I design for my <em>classroom</em></h1>
   <p class="lead">
     I design teaching materials that build conceptual understanding, strengthen mathematical communication, and give students structured opportunities to think deeply, apply ideas, and grow in confidence. Rather than a public file repository, this page gives an overview of what I create — selected samples are available on request.
   </p>
+</div>
+
+<div class="resource-invite">
+  <h2>Try a lesson</h2>
+  <p>Start with a cube, explore the expansion of a binomial and see how I use a student’s attempts to plan my next question.</p>
+  <div class="actions"><a class="btn-primary" href="/#classroom">Explore the model →</a><a class="text-link" href="/binomial-workbook/" target="_blank" rel="noopener">Open the live workbook ↗</a><a class="text-link" href="/binomial-workbook/tracker.html" target="_blank" rel="noopener">View the tracker ↗</a></div>
 </div>
 
 <div class="resource-grid resource-grid-lg">

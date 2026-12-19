@@ -5,7 +5,7 @@ title: About Me
 
 <div class="page-card">
   <span class="section-eyebrow">About Me</span>
-  <h1>IBDP Extended Essay Coordinator &amp; Mathematics Teacher, Hong Kong</h1>
+  <h1>IBDP Extended Essay Coordinator &amp; Mathematics Teacher, <em>Hong Kong</em></h1>
 
   <p>
     I am Harish Kumar, an IBDP Extended Essay Coordinator and high school mathematics teacher based in Hong Kong, with eight years' experience in international education and more than four years of continuous high school mathematics teaching. I currently teach Grades 9–12 mathematics, including IBDP Mathematics: Analysis &amp; Approaches and Applications &amp; Interpretation in Grades 11–12, and lead my school's Extended Essay programme. My earlier work included teaching middle school mathematics and interdisciplinary STEM.
@@ -39,4 +39,5 @@ title: About Me
   <p>
     This portfolio shares my teaching philosophy, professional experience, and selected resources that reflect my approach to teaching and learning. It also includes seven interactive projects under Digital Innovation Projects, including <strong>Leadership Compass OS</strong>, that demonstrate how I think about the operational side of school and Extended Essay leadership.
   </p>
+  <div class="actions related-links"><a href="/#classroom" class="btn-primary">Explore my classroom →</a><a class="text-link" href="/#extended-essay">Follow an Extended Essay →</a><a class="text-link" href="/projects.html">See all seven projects →</a></div>
 </div>

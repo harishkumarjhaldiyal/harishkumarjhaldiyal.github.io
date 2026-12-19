@@ -5,13 +5,20 @@ title: Digital Innovation Projects
 
 <div class="page-card">
   <span class="section-eyebrow">Digital Innovation Projects</span>
-  <h1>Tools I have built</h1>
+  <h1>Tools I’ve <em>built.</em></h1>
   <p>
     Seven projects that put my thinking about teaching, coordination, and school leadership into practice — including an interactive mathematics workbook with a live tracker, student guidance, departmental assessment tools, and systems for coordination and leadership.
   </p>
+  <div class="project-filter" role="group" aria-label="Filter projects" hidden>
+    <button data-filter="all" aria-pressed="true">All seven</button>
+    <button data-filter="classroom" aria-pressed="false">Classroom</button>
+    <button data-filter="coordination" aria-pressed="false">Coordination</button>
+    <button data-filter="leadership" aria-pressed="false">School leadership</button>
+    <span role="status" aria-live="polite"></span>
+  </div>
 </div>
 
-<div class="feature-card feature-ia has-shot">
+<div data-category="classroom" class="feature-card feature-ia has-shot">
   <a class="fc-shot" href="{{ '/binomial-workbook/' | relative_url }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/img/projects/binomial-workbook.jpg' | relative_url }}" alt="Interactive Binomial Theorem Workbook with a fictional demo learner" width="1440" height="900" loading="lazy"></a>
   <div class="fc-body">
     <span class="fc-eyebrow">Classroom Tool · For Students and Teachers</span>
@@ -22,7 +29,7 @@ title: Digital Innovation Projects
   </div>
 </div>
 
-<div class="feature-card feature-ia has-shot">
+<div data-category="classroom" class="feature-card feature-ia has-shot">
   <a class="fc-shot" href="{{ '/ia-compass/' | relative_url }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/img/projects/ia-compass.jpg' | relative_url }}" alt="IB Math IA Compass landing screen with course pathway cards" width="1440" height="900" loading="lazy"></a>
   <div class="fc-body">
     <span class="fc-eyebrow">For Students</span>
@@ -32,7 +39,7 @@ title: Digital Innovation Projects
   </div>
 </div>
 
-<div class="feature-card has-shot">
+<div data-category="coordination" class="feature-card has-shot">
   <a class="fc-shot" href="{{ '/ee-platform/' | relative_url }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/img/projects/ee-platform.jpg' | relative_url }}" alt="Extended Essay Coordination Platform deadline calendar with milestone countdowns (fictional data)" width="1440" height="900" loading="lazy"></a>
   <div class="fc-body">
     <span class="fc-eyebrow">Production Tool · For Coordinators</span>
@@ -42,7 +49,7 @@ title: Digital Innovation Projects
   </div>
 </div>
 
-<div class="feature-card feature-integrity has-shot">
+<div data-category="classroom coordination" class="feature-card feature-integrity has-shot">
   <a class="fc-shot" href="{{ '/ia-integrity-tracker/' | relative_url }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/img/projects/ia-integrity-tracker.jpg' | relative_url }}" alt="Integrity Tracker explaining its three review checks, above the tracker table (fictional data)" width="1440" height="900" loading="lazy"></a>
   <div class="fc-body">
     <span class="fc-eyebrow">Production Tool · For All Teachers</span>
@@ -52,7 +59,7 @@ title: Digital Innovation Projects
   </div>
 </div>
 
-<div class="feature-card has-shot">
+<div data-category="classroom leadership" class="feature-card has-shot">
   <a class="fc-shot" href="{{ '/maths-dashboard/' | relative_url }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/img/projects/maths-dashboard.jpg' | relative_url }}" alt="Maths Department Dashboard overview with every student shown as a dot and headline figures (fictional data)" width="1440" height="900" loading="lazy"></a>
   <div class="fc-body">
     <span class="fc-eyebrow">Production Tool · For Departments</span>
@@ -62,7 +69,7 @@ title: Digital Innovation Projects
   </div>
 </div>
 
-<div class="feature-card has-shot">
+<div data-category="leadership" class="feature-card has-shot">
   <a class="fc-shot" href="{{ '/cover-teachers/' | relative_url }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/img/projects/cover-teachers.jpg' | relative_url }}" alt="Cover Teachers suggesting subject-matched cover for each period (fictional data)" width="1440" height="900" loading="lazy"></a>
   <div class="fc-body">
     <span class="fc-eyebrow">For School Leadership</span>
@@ -72,7 +79,7 @@ title: Digital Innovation Projects
   </div>
 </div>
 
-<div class="feature-card has-shot">
+<div data-category="leadership coordination" class="feature-card has-shot">
   <a class="fc-shot" href="{{ '/leadership-compass/' | relative_url }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/img/projects/leadership-compass.jpg' | relative_url }}" alt="Leadership Compass OS executive overview with open actions by role (fictional data)" width="1440" height="900" loading="lazy"></a>
   <div class="fc-body">
     <span class="fc-eyebrow">Leadership Prototype</span>

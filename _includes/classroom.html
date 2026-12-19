@@ -1,0 +1,83 @@
+<section class="wrap block" id="classroom" aria-labelledby="lesson-title">
+  <div class="section-title">
+    <div><span class="kicker">Inside my classroom</span><h2 id="lesson-title">Eight pieces. <em>Four terms.</em></h2></div>
+    <p>Before we expand a bracket, I ask students to make a prediction. If we cut a cube into eight pieces, why do we only get four terms in the algebra?</p>
+  </div>
+  <div class="lesson">
+    <div class="model">
+      <div class="model-head"><span>Interactive model</span><button id="reset-cube"><svg class="icon" aria-hidden="true"><use href="#rotate"/></svg> Reset</button></div>
+      <svg id="solid" viewBox="0 0 480 352" tabindex="0" role="group" aria-label="Drag or use arrow keys to rotate the cube. Each of the three edges has parts a and b."></svg>
+      <p class="grab">Drag to rotate <span>·</span> Select a term to isolate its pieces</p>
+      <div class="terms" role="group" aria-label="Highlight matching volumes">
+        <button data-term="all" aria-pressed="true">(a + b)³</button><span>=</span>
+        <button data-term="0" aria-pressed="false">a³</button><span>+</span>
+        <button data-term="1" aria-pressed="false">3a²b</button><span>+</span>
+        <button data-term="2" aria-pressed="false">3ab²</button><span>+</span>
+        <button data-term="3" aria-pressed="false">b³</button>
+      </div>
+      <div class="sliders">
+        <label>Pull apart <input id="gap" type="range" min="0" max="100" value="55"></label>
+        <label>Size of a <input id="side" type="range" min="25" max="75" value="62" aria-label="Size of a as a percentage of a plus b"></label>
+      </div>
+    </div>
+    <div class="lesson-content">
+      <div class="switch lesson-switch" role="group" aria-label="Classroom activity">
+        <button data-lesson="explore" aria-pressed="true">Explore</button>
+        <button data-lesson="practice" aria-pressed="false">Try it</button>
+        <button data-lesson="teacher" aria-pressed="false">Teacher view</button>
+      </div>
+      <div id="explore">
+        <h3>Which pieces belong together?</h3>
+        <p id="explanation" aria-live="polite">Each edge splits into two lengths, a and b. Choose one length in each direction to make a piece. How many ways can you pick b exactly once?</p>
+        <div class="pascal">
+          <div aria-label="First four rows of Pascal’s triangle"><span>1</span><span>1　1</span><span>1　2　1</span><span id="coeff"><b>1</b><b>3</b><b>3</b><b>1</b></span></div>
+          <p>The counts give us a row of <strong>Pascal’s triangle.</strong></p>
+        </div>
+        <button class="text-link" data-go="practice">Try a question <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+      <div id="practice" hidden>
+        <h3>Same idea, different challenges</h3>
+        <div class="levels" role="group" aria-label="Choose the level of support">
+          <button data-level="0" aria-pressed="false">Build confidence</button><button data-level="1" aria-pressed="true">Core</button><button data-level="2" aria-pressed="false">Go deeper</button>
+        </div>
+        <form id="exercise">
+          <label for="answer" id="question"></label>
+          <div class="answer-row"><input id="answer" name="answer" inputmode="numeric" required pattern="[0-9]{1,4}" maxlength="4" title="Enter a whole number" autocomplete="off"><button class="btn-primary">Check</button><button type="button" class="text-link" id="hint">Hint</button></div>
+          <div id="feedback" role="status"></div>
+        </form>
+        <button class="text-link" data-go="teacher">See what I see <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+      <div id="teacher" hidden>
+        <h3>What would I ask next?</h3>
+        <p id="source"></p>
+        <div id="attempts"></div>
+        <p id="response"></p>
+        <a class="text-link" href="/binomial-workbook/tracker.html" target="_blank" rel="noopener">Open the full demo tracker ↗</a>
+      </div>
+    </div>
+  </div>
+  <div class="related"><p>In Grades 9–10 I teach AERO/Common Core mathematics. In the IB Diploma I teach both AA and AI.</p><a href="/binomial-workbook/" class="text-link" target="_blank" rel="noopener">Try the live workbook ↗</a></div>
+  <div class="language" id="vocabulary">
+    <div>
+      <span class="kicker">Language in maths</span>
+      <h3>Show me what you mean.</h3>
+      <p>A student can often show me where a curve changes direction before they can explain it in English. I start with the picture and give them time to find the words.</p>
+      <div class="concepts" role="group" aria-label="Mathematical concept"><button aria-pressed="true">Turning point</button><button aria-pressed="false">Gradient</button><button aria-pressed="false">Roots</button></div>
+      <div class="languages" role="group" aria-label="Language of term and definition">
+        <button data-lang="en" aria-pressed="true">English</button><button data-lang="zh-Hant" lang="zh-Hant" aria-pressed="false">繁體中文</button><button data-lang="zh-Hans" lang="zh-Hans" aria-pressed="false">简体中文</button><button data-lang="ko" lang="ko" aria-pressed="false">한국어</button><button data-lang="ja" lang="ja" aria-pressed="false">日本語</button>
+      </div>
+    </div>
+    <div class="word-card">
+      <svg viewBox="0 0 200 150" aria-hidden="true">
+        <path id="word-axes" d="M8 116H192M100 142V8" stroke="#8b9eba" fill="none"/>
+        <path d="M16 15Q100 195 184 15" fill="none" stroke="#2658e8" stroke-width="3"/>
+        <g id="trace-steps" fill="#2055ea" style="visibility:hidden"><circle cx="16" cy="15" r="4"/><circle cx="58" cy="82.5" r="4"/><circle cx="142" cy="82.5" r="4"/><circle cx="184" cy="15" r="4"/></g>
+        <g id="roots" fill="#0b8886" stroke="#fff" stroke-width="2" visibility="hidden"><circle cx="44" cy="65" r="6"/><circle cx="156" cy="65" r="6"/></g>
+        <path id="slope" stroke="#0b8886" stroke-width="2" visibility="hidden"/>
+        <g id="dot"><circle r="14" fill="#0ca09c" opacity=".16"/><circle r="6" fill="#0b8886" stroke="white" stroke-width="2"/></g>
+      </svg>
+      <div><div id="translation" aria-live="polite"><strong>Turning point</strong><p>The point where this curve stops falling and starts rising.</p></div>
+      <button class="text-link" id="replay"><svg class="icon" aria-hidden="true"><use href="#rotate"/></svg> Trace the curve</button></div>
+    </div>
+  </div>
+</section>
